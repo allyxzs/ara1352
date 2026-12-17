@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 414" role="img" aria-label="Preservation risk per record">
+<rect width="760" height="414" fill="#150a24"/>
+<text x="36" y="48" font-family="sans-serif" font-size="26" font-weight="700" fill="#ffffff">ARA 1352 · preservation risk</text>
+<text x="36" y="96" font-family="sans-serif" font-size="17" fill="#e9e2ff">VHS-1987</text>
+<rect x="270" y="76" width="400" height="26" rx="13" fill="#a78bfa"/>
+<text x="684" y="96" font-family="sans-serif" font-size="17" font-weight="700" fill="#f472b6">100</text>
+<text x="36" y="150" font-family="sans-serif" font-size="17" fill="#e9e2ff">DAT-1994</text>
+<rect x="270" y="130" width="280" height="26" rx="13" fill="#a78bfa"/>
+<text x="564" y="150" font-family="sans-serif" font-size="17" font-weight="700" fill="#f472b6">70</text>
+<text x="36" y="204" font-family="sans-serif" font-size="17" fill="#e9e2ff">FLV-2009</text>
+<rect x="270" y="184" width="280" height="26" rx="13" fill="#a78bfa"/>
+<text x="564" y="204" font-family="sans-serif" font-size="17" font-weight="700" fill="#f472b6">70</text>
+<text x="36" y="258" font-family="sans-serif" font-size="17" fill="#e9e2ff">MOV-2019</text>
+<rect x="270" y="238" width="120" height="26" rx="13" fill="#a78bfa"/>
+<text x="404" y="258" font-family="sans-serif" font-size="17" font-weight="700" fill="#f472b6">30</text>
+<text x="36" y="312" font-family="sans-serif" font-size="17" fill="#e9e2ff">MP4-2021</text>
+<rect x="270" y="292" width="0" height="26" rx="13" fill="#a78bfa"/>
+<text x="284" y="312" font-family="sans-serif" font-size="17" font-weight="700" fill="#f472b6">0</text>
+<text x="36" y="366" font-family="sans-serif" font-size="17" fill="#e9e2ff">MP4-2023</text>
+<rect x="270" y="346" width="0" height="26" rx="13" fill="#a78bfa"/>
+<text x="284" y="366" font-family="sans-serif" font-size="17" font-weight="700" fill="#f472b6">0</text>
+</svg>
