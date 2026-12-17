@@ -1,0 +1,58 @@
+{
+  "records": [
+    {
+      "id": "VHS-1987",
+      "title": "Spring Recital 1987",
+      "year": 1987,
+      "format": "vhs",
+      "sizeMb": 0,
+      "checksum": false,
+      "copies": 1
+    },
+    {
+      "id": "DAT-1994",
+      "title": "Studio rehearsal audio",
+      "year": 1994,
+      "format": "dat",
+      "sizeMb": 0,
+      "checksum": true,
+      "copies": 1
+    },
+    {
+      "id": "MP4-2021",
+      "title": "River Ballet premiere",
+      "year": 2021,
+      "format": "mp4",
+      "sizeMb": 1840,
+      "checksum": true,
+      "copies": 3
+    },
+    {
+      "id": "MOV-2019",
+      "title": "Backstage interviews",
+      "year": 2019,
+      "format": "mov",
+      "sizeMb": 960,
+      "checksum": false,
+      "copies": 2
+    },
+    {
+      "id": "FLV-2009",
+      "title": "Web clip, street battle",
+      "year": 2009,
+      "format": "flv",
+      "sizeMb": 84,
+      "checksum": true,
+      "copies": 1
+    },
+    {
+      "id": "MP4-2023",
+      "title": "Dawn Finale, full cast",
+      "year": 2023,
+      "format": "mp4",
+      "sizeMb": 2210,
+      "checksum": true,
+      "copies": 2
+    }
+  ]
+}
